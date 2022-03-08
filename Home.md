@@ -1,0 +1,1 @@
+Welkom bij mijn wiki voor WAFS. In deze wiki beschrijf ik mijn proces voor het maken van mijn food scanner app. 
