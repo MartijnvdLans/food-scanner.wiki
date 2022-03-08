@@ -9,5 +9,5 @@
 * [Activity Diagram](https://github.com/MartijnvdLans/food-scanner/wiki/Activity-Diagram)
 
 ### Week 4
-* [Routing](Activity Diagram](https://github.com/MartijnvdLans/food-scanner/wiki/Routing)
-* [Het prototype](Activity Diagram](https://github.com/MartijnvdLans/food-scanner/wiki/Het-prototype)
+* [Routing](https://github.com/MartijnvdLans/food-scanner/wiki/Routing)
+* [Het prototype](https://github.com/MartijnvdLans/food-scanner/wiki/Het-prototype)
