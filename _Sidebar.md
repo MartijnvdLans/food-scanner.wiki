@@ -2,7 +2,7 @@
 * [Visitekaartje]()
 
 ### Week 2
-* [Opdracht]()
+* [Opdracht](https://github.com/MartijnvdLans/food-scanner/wiki/Opdracht)
 * [Schetsen]()
 * [Stand van zaken]()
 
