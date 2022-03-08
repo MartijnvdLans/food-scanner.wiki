@@ -8,6 +8,6 @@ Een probleem waar ik tegen aan liep met controleren of het goed werkte met de AP
 
 Uiteindelijk had ik na een dag hard werken de volgende styling
 
-<img src="https://github.com/MartijnvdLans/food-scanner/blob/main/FoodApp/images/styling-1.gif?raw=true" WIDTH="300px">
+<img src="https://github.com/MartijnvdLans/food-scanner/blob/main/Docs-Wiki/styling-1.gif?raw=true" WIDTH="300px">
 
 De v3.1.19 was voor mij om te kijken of github de bestanden had geupdate.
