@@ -2,9 +2,7 @@
 * [Visitekaartje](https://github.com/MartijnvdLans/food-scanner/wiki/Visitekaartje)
 
 ### Week 2
-* [Opdracht](https://github.com/MartijnvdLans/food-scanner/wiki/Opdracht)
-* [Schetsen]()
-* [Stand van zaken](https://github.com/MartijnvdLans/food-scanner/wiki/Stand-van-zaken---week-1)
+* [De Opdracht](https://github.com/MartijnvdLans/food-scanner/wiki/Opdracht)
 
 ### Week 3
 * [Corona]()
