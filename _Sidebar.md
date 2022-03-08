@@ -5,9 +5,8 @@
 * [Food scanner](https://github.com/MartijnvdLans/food-scanner/wiki/Food-scanner)
 
 ### Week 3
-* [Corona]()
-* [Activity Diagram]()
-* [Stand van zaken]()
+* [Styling](https://github.com/MartijnvdLans/food-scanner/wiki/Styling)
+* [Activity Diagram](https://github.com/MartijnvdLans/food-scanner/wiki/Activity-Diagram)
 
 ### Week 4
 * [Routing]()
