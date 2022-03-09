@@ -1,1 +1,3 @@
-asdfghjkl
+Na heel wat tegenslagen is het me uiteindelijk met meer dan 130 commits gelukt om een live demo te maken voor mijn User Story. Deze User story is te vinden op [https://martijnvdlans.github.io/food-scanner/FoodApp/index.html](https://martijnvdlans.github.io/food-scanner/FoodApp/index.html) en is vooral bedoeld voor mobiele devices.
+
+<img src="https://github.com/MartijnvdLans/food-scanner/blob/main/Docs-Wiki/styling-2.gif?raw=true" WIDTH="400px">
